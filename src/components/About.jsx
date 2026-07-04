@@ -27,7 +27,7 @@ const TypewriterText = ({ text, delay = 0 }) => {
       onViewportEnter={() => {
         setTimeout(() => setStarted(true), delay);
       }}
-      viewport={{ once: true, margin: "-100px" }}
+      viewport={{ once: true }}
     >
       {displayedText}
       {/* Only show cursor while typing is in progress */}
@@ -129,7 +129,7 @@ const About = () => {
                       cursor: 'pointer',
                     }}
                   >
-                    1+
+                    3+
                   </motion.div>
                   <p style={{
                     fontSize: '0.95rem',
@@ -224,11 +224,11 @@ const About = () => {
                 >
                   <motion.span
                     whileHover={{ scale: 1.3 }}
-                    style={{ 
-                      width: '10px', 
-                      height: '10px', 
-                      borderRadius: '50%', 
-                      backgroundColor: 'var(--accent-primary)', 
+                    style={{
+                      width: '10px',
+                      height: '10px',
+                      borderRadius: '50%',
+                      backgroundColor: 'var(--accent-primary)',
                       display: 'inline-block',
                       flexShrink: 0
                     }}

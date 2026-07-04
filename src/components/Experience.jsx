@@ -7,9 +7,9 @@ const Experience = () => {
   const experiences = [
     {
       id: 1,
-      role: "Intern (Software Developer)",
+      role: "Software Developer",
       company: "X Vector Technologies Pvt. Ltd",
-      duration: "Aug 2024 - Sep 2025",
+      duration: "Aug 2024 - Feb 2026",
       description: "Assist with tasks such as website development, creating user-friendly and visually appealing frontends. Build websites tailored to meet client requirements. Collaborate with cross-functional teams to ensure objectives are met, from planning to deployment. Deliver responsive, scalable web solutions."
     },
     {
@@ -45,7 +45,7 @@ const Experience = () => {
         }} />
 
         {experiences.map((exp, index) => (
-          <motion.div 
+          <motion.div
             key={exp.id}
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -55,47 +55,47 @@ const Experience = () => {
             whileTap={{ scale: 0.98 }}
             style={{ position: 'relative', paddingLeft: '4rem', marginBottom: '3rem', zIndex: 1, cursor: 'pointer' }}
           >
-              <div style={{
-                position: 'absolute',
-                left: '8px',
-                top: '0',
-                width: '34px',
-                height: '34px',
-                borderRadius: '50%',
-                background: 'var(--card-bg)',
-                border: '2px solid var(--border-color)',
-                boxShadow: '2px 2px 0px var(--shadow-color)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center'
-              }}>
-                <Briefcase size={16} color="var(--accent-primary)" />
-              </div>
-              
-              <div className="glass-card" style={{ padding: '2rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', marginBottom: '1rem', gap: '1rem' }}>
-                  <div>
-                    <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)' }}>{exp.role}</h3>
-                    <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--accent-secondary)' }}>{exp.company}</h4>
-                  </div>
-                  <span style={{ 
-                    padding: '0.25rem 0.75rem', 
-                    background: 'var(--accent-light)', 
-                    border: '1px solid var(--border-color)',
-                    borderRadius: '6px',
-                    fontSize: '0.85rem',
-                    fontWeight: 700,
-                    color: 'var(--accent-primary)',
-                    height: 'fit-content'
-                  }}>
-                    {exp.duration}
-                  </span>
+            <div style={{
+              position: 'absolute',
+              left: '8px',
+              top: '0',
+              width: '34px',
+              height: '34px',
+              borderRadius: '50%',
+              background: 'var(--card-bg)',
+              border: '2px solid var(--border-color)',
+              boxShadow: '2px 2px 0px var(--shadow-color)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center'
+            }}>
+              <Briefcase size={16} color="var(--accent-primary)" />
+            </div>
+
+            <div className="glass-card" style={{ padding: '2rem' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', marginBottom: '1rem', gap: '1rem' }}>
+                <div>
+                  <h3 style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--text-primary)' }}>{exp.role}</h3>
+                  <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--accent-secondary)' }}>{exp.company}</h4>
                 </div>
-                <p className="text-muted" style={{ lineHeight: 1.7, fontSize: '0.95rem' }}>{exp.description}</p>
+                <span style={{
+                  padding: '0.25rem 0.75rem',
+                  background: 'var(--accent-light)',
+                  border: '1px solid var(--border-color)',
+                  borderRadius: '6px',
+                  fontSize: '0.85rem',
+                  fontWeight: 700,
+                  color: 'var(--accent-primary)',
+                  height: 'fit-content'
+                }}>
+                  {exp.duration}
+                </span>
               </div>
-            </motion.div>
-          ))}
-        </div>
+              <p className="text-muted" style={{ lineHeight: 1.7, fontSize: '0.95rem' }}>{exp.description}</p>
+            </div>
+          </motion.div>
+        ))}
+      </div>
     </section>
   );
 };

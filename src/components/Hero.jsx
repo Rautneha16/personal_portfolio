@@ -4,6 +4,7 @@ import { ArrowRight, Mail } from 'lucide-react';
 import Image from 'next/image';
 import avatarImage from './images/avatar.png';
 import heroVideo from './images/video/video.mp4'; 
+import ShinyText from './ShinyText';
 
 const techIcons = [
   { label: 'HTML5', color: '#E44D26', symbol: '<>' },
@@ -169,7 +170,7 @@ const Hero = () => {
               textShadow: '0 0 30px rgba(255,42,122,0.5), 0 0 60px rgba(124,59,237,0.3)',
               letterSpacing: '0.06em',
             }}>
-              <span className="text-gradient">Neha Raut</span>
+              <ShinyText text="Neha Raut" speed={2} delay={0} color="#e5e9f0" shineColor="#00ffff" spread={120} direction="left" />
             </h1>
 
             <p style={{

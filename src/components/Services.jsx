@@ -30,7 +30,7 @@ const Services = () => {
         transition={{ duration: 0.6 }}
         viewport={{ once: true }}
       >
-        <h2 className="heading-lg">My <span className="text-gradient">Services</span></h2>
+        <h2 className="heading-lg">Which Sector I <span className="text-gradient">Master</span></h2>
       </motion.div>
 
       <motion.div

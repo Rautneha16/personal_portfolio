@@ -7,7 +7,7 @@ const Skills = () => {
     {
       title: "Programming & UI",
       skills: [
-        { name: "HTML/CSS", level: 90 },
+        { name: "HTML / CSS", level: 90 },
         { name: "React JS / Angular", level: 85 },
         { name: "Java / C++", level: 80 },
         { name: ".NET", level: 75 }
@@ -16,7 +16,7 @@ const Skills = () => {
     {
       title: "Database & Tools",
       skills: [
-        { name: "SQL & DBMS", level: 85 },
+        { name: "Postgre & SQL", level: 85 },
         { name: "VS Code", level: 95 },
         { name: "GitHub", level: 90 },
         { name: "Data Management", level: 80 }
@@ -60,7 +60,7 @@ const Skills = () => {
             <h3 className="heading-md" style={{ color: 'var(--accent-secondary)', fontWeight: 800 }}>{category.title}</h3>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', marginTop: '2rem' }}>
               {category.skills.map((skill, index) => (
-                <motion.div 
+                <motion.div
                   key={skill.name}
                   whileHover={{ scale: 1.03, x: 5 }}
                   whileTap={{ scale: 0.98 }}
